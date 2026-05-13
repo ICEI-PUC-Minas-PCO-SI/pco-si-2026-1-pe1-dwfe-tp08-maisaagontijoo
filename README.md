@@ -5,15 +5,19 @@ Nesta atividade, você fazer exercícios de programação para vai praticar a ma
 
 ## Informações Gerais
 
-- Nome:
-- Matricula:
+- Nome: Maísa Gontijo Oliveira
+- Matricula: 907599
 
 ## Prints do console do navegador
 
-<<  COLOQUE A IMAGEM - LISTAGEM DE TÍTULOS - AQUI >>
+LISTAGEM DE TÍTULOS
+![Listagem títulos](public/imgs/listagem_titulos.png)
 
-<<  COLOQUE A IMAGEM - CÁLCULO DE MÉDIAS - AQUI >>
+CÁLCULO DE MÉDIAS
+![Cálculo médias](public/imgs/medias.png)
 
-<<  COLOQUE A IMAGEM - RESUMO DE VERIFICAÇÕES (SOME E EVERY) - AQUI >>
+RESUMO DE VERIFICAÇÕES (SOME E EVERY)
+![Some e every](public/imgs/some_every.png)
 
-<<  COLOQUE A IMAGEM - PÁGINA COM O RESUMO - AQUI >>
+PÁGINA COM O RESUMO
+![Resumo](public/imgs/resumo.png)
